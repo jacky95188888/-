@@ -73,7 +73,7 @@ function svgFor(s){
  if(modern&&s.room==='living'&&s.window==='both')out+='<path d="M48 129L272 129" fill="none" stroke="#306f68" stroke-width="1.9" stroke-dasharray="4 4"/>'+txt(160,111,'可能交換路徑',9,'#306f68');
  if(modern&&s.room==='living'&&s.window==='one')out+='<path d="M48 129L106 129" fill="none" stroke="#306f68" stroke-width="1.9" stroke-dasharray="4 4"/>';
  layoutObjects(s).forEach(o=>out+=furniture(o,o.label===c.move.label,overlap&&o.label===c.move.label));
- if(modern&&s.room==='study'){const arrow=s.layout==='original'?'M168 154L168 55':'M232 145L135 145';out+='<path d="'+arrow+'" fill="none" stroke="#306f68" stroke-width="1.9" stroke-dasharray="4 3" marker-end="url(#readingArrow)"/>'+txt(s.layout==='original'?190:199,s.layout==='original'?151:158,'閱讀方向',9,'#306f68');}
+ if(modern&&s.room==='study'){const arrow=s.layout==='original'?'M168 154L168 55':'M232 145L135 145';out+='<path d="'+arrow+'" fill="none" stroke="#306f68" stroke-width="1.9" stroke-dasharray="4 3" marker-end="url(#readingArrow)"/>'+txt(s.layout==='original'?194:200,s.layout==='original'?151:97,'閱讀方向',9,'#306f68');}
  if(overlap){out+='<rect x="229" y="182" width="39" height="47" rx="3" fill="none" stroke="#a34737" stroke-width="2.6" stroke-dasharray="4 3"/>'+txt(249,250,'示意相交',10,'#a34737',800);}
  else {out+=txt(c.door.x+(c.door.side==='bottom-right'?-25:24),c.door.side==='top-left'?29:248,'入口',10,'#394b49');}
  if(s.room==='studio'&&overlap)out+=txt(200,248,'入口',10,'#394b49');
