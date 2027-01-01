@@ -1,0 +1,20 @@
+name: Test Tianheng Habitat
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tianheng-habitat-v1.html'
+      - 'tianheng-habitat-v1.css'
+      - 'tianheng-habitat-v1.js'
+      - 'tianheng-habitat-tests-v1.js'
+      - 'index.html'
+      - '.github/workflows/test-tianheng-habitat.yml'
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tianheng-habitat-tests-v1.js

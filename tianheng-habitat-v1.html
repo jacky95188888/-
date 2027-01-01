@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#121018"><meta name="description" content="天衡安心居所：三種虛構空間配置，分辨傳統方位文化和可觀察的門窗、光線與動線。">
+<title>天衡｜安心居所・空間圖冊</title>
+<link rel="icon" href="./tianheng-icon.svg"><link rel="stylesheet" href="./tianheng-habitat-v1.css?v=20270101">
+</head>
+<body>
+<main class="shell">
+  <nav class="topbar" aria-label="網站導覽"><a href="./">‹ 返回天衡主頁</a><a href="./tianheng-bazi-chart-v1.html">四柱專業排盤 ›</a></nav>
+  <header class="hero"><div class="hero-seal" aria-hidden="true"><svg viewBox="0 0 80 80" width="68" height="68"><circle cx="40" cy="40" r="36"/><path d="M40 10V70M10 40H70M19 19L61 61M61 19L19 61M27 53V29H53V45H45V53Z"/><path d="M34 29V41H45M27 47H34M47 29V36"/><circle cx="40" cy="40" r="31" stroke-dasharray="1 7"/></svg></div><div><p class="eyebrow">TIANHENG · 空間圖冊 01</p><h1>安心居所<span>讀懂一個空間</span></h1><p class="lede">比較家具位置，分開看傳統方位與門窗、光線、動線。不用提供住址、照片或出生資料。</p></div></header>
+  <section class="intro-strip" aria-label="工具用途"><b>免費互動示範</b><span>虛構平面・非現場量測或吉凶判定・可重設。</span></section>
+  <section class="room-zone" id="room-picker" tabindex="-1" aria-labelledby="room-title"><div class="section-head"><div><span class="chapter-no">01 / 居所</span><h2 id="room-title">選擇居所範例</h2></div><span class="small-note">選一個，即可開始</span></div>
+    <div class="room-buttons" role="group" aria-label="居所範例">
+      <button type="button" data-room="studio" aria-pressed="true"><svg viewBox="0 0 52 42" aria-hidden="true"><path d="M4 38V5h44v33H36M4 38h22"/><rect x="8" y="10" width="17" height="22" rx="2"/><rect x="11" y="13" width="11" height="6" rx="1"/><path d="M30 10H43V18H30Z M30 24H43V32H30Z"/></svg><span>01 套房</span><small>入口動線</small></button>
+      <button type="button" data-room="living" aria-pressed="false"><svg viewBox="0 0 52 42" aria-hidden="true"><path d="M4 5h44v33H4zM4 14v14M48 14v14"/><rect x="10" y="23" width="20" height="10" rx="3"/><rect x="26" y="12" width="12" height="8" rx="3"/><path d="M40 9h5v17h-5z"/></svg><span>02 客廳</span><small>門窗開口</small></button>
+      <button type="button" data-room="study" aria-pressed="false"><svg viewBox="0 0 52 42" aria-hidden="true"><path d="M4 38V5h44v33H18M4 38h6M15 5h22"/><rect x="14" y="13" width="23" height="10" rx="1"/><rect x="21" y="26" width="9" height="8" rx="2"/><path d="M41 9h4v23h-4z"/></svg><span>03 書房</span><small>閱讀方向</small></button>
+    </div>
+  </section>
+  <div class="workspace">
+    <section class="plan-card" aria-labelledby="plan-title"><header class="panel-head"><div><span class="chapter-no">02 / 空間比較</span><h2 id="plan-title">小坪數套房</h2></div><span class="stamp">虛構示意</span></header>
+      <div class="layer-switch" role="group" aria-label="圖層選擇">
+        <button type="button" data-layer="modern" aria-pressed="true"><b>日常生活</b><small>光・風・動線</small></button>
+        <button type="button" data-layer="culture" aria-pressed="false"><b>傳統方位</b><small>文化閱讀</small></button>
+      </div>
+      <div id="orientation-panel" class="orientation-panel" hidden><label for="orientation">圖上方代表哪個方向？</label><select id="orientation"><option value="unknown">方向未設定（不推定）</option><option value="north">北方</option><option value="east">東方</option><option value="south">南方</option><option value="west">西方</option></select><p>方位僅供傳統文化標示，不會改變空間的實際位置或觀察結果。</p></div>
+      <figure class="plan-figure"><div class="plan-paper"><div class="plan-caption"><span id="figureMode">生活觀察圖</span><span id="figureIndex">圖 01 / 03</span></div><svg id="plan" viewBox="0 0 320 280" role="img" aria-labelledby="planSvgTitle planSvgDesc"></svg><figcaption id="diagramLegend" class="diagram-legend"></figcaption></div><p class="figure-note">圖面比例僅為概念示意；未量測實際採光、氣流、通路或建築安全。</p></figure>
+      <p id="planQuickStatus" class="plan-quick-status"></p>
+      <div class="compare-heading"><div><h3>比較家具位置</h3><p id="comparePrompt"></p></div><button id="reset" class="subtle" type="button">重設</button></div>
+      <div class="compare-buttons" role="group" aria-label="家具位置比較"><button type="button" data-layout="original" aria-pressed="true"><small>原始配置</small><b id="originalLabel"></b></button><button type="button" data-layout="alternate" aria-pressed="false"><small>示範替代配置</small><b id="alternateLabel"></b></button></div>
+      <div id="window-panel" class="extra-control" hidden><span>開窗狀態（只作概念示意）</span><div role="group" aria-label="開窗示意" class="mini-options"><button type="button" data-window="none" aria-pressed="true">尚未開窗</button><button type="button" data-window="one" aria-pressed="false">一側開口</button><button type="button" data-window="both" aria-pressed="false">兩側開口</button></div></div>
+      <div id="period-panel" class="extra-control" hidden><span>選擇常用閱讀時段（不模擬日照）</span><div role="group" aria-label="閱讀時段" class="mini-options"><button type="button" data-period="morning" aria-pressed="true">上午</button><button type="button" data-period="afternoon" aria-pressed="false">下午</button><button type="button" data-period="night" aria-pressed="false">夜間</button></div></div>
+      <label class="no-move"><input id="no-move" type="checkbox"> 我不方便搬動家具，只想先觀察</label>
+    </section>
+    <section class="result-card" aria-labelledby="result-title"><header class="panel-head"><div><span class="chapter-no">03 / 觀察筆記</span><h2 id="result-title">讀懂圖面變化</h2></div><span class="stamp muted-stamp" id="layoutStamp">原始配置</span></header>
+      <div id="resultLive" aria-live="polite" aria-atomic="true">
+        <div class="status-box" id="statusBox"><span id="statusKicker">圖面事實</span><h3 id="statusTitle"></h3><p id="statusText"></p></div>
+        <article class="insight"><div class="insight-num">觀</div><div><h3>值得觀察</h3><p id="observeText"></p></div></article>
+        <article class="insight"><div class="insight-num">試</div><div><h3>如何動手</h3><p id="actionText"></p></div></article>
+        <article class="insight"><div class="insight-num">界</div><div><h3>不能從圖面判定</h3><p id="limitText"></p></div></article>
+        <article id="cultureNote" class="culture-note" hidden><h3>傳統文化背景</h3><p id="cultureText"></p><p>《黃帝宅經》記載古代居處與方位的象徵分類；本圖只整理方向，不套用禍福、風速或吉凶評級。</p><a href="https://ctext.org/wiki.pl?if=en&amp;res=908557" target="_blank" rel="noopener noreferrer">正統道藏本目錄 ↗</a>　<a href="https://zh.wikisource.org/zh-hant/宅經_(四庫全書本)" target="_blank" rel="noopener noreferrer">四庫本提要 ↗</a></article>
+      </div>
+      <a class="back-room" href="#room-picker">↑ 返回居所範例</a>
+    </section>
+  </div>
+  <section class="sources" aria-labelledby="source-title"><div class="section-head"><div><span class="chapter-no">04 / 來源與邊界</span><h2 id="source-title">文化與現代觀察，分開閱讀</h2></div></div><div class="source-grid">
+      <article><span>文化文獻</span><h3>《黃帝宅經》</h3><p>國家圖書館著錄明崇禎庚午（1630）刊本、二卷；作者歸屬有版本考證疑義。本圖未逐字轉錄古籍，也不採用古籍禍福預言評級。</p><a href="https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&amp;SourceID=1&amp;item=a76eae0886634e2caa599b10a781e1d2fDU1Mzg00.dTFjYMB_b66ZELSJmwvfuXPEKJoVEAXABAfCUcCT05E_&amp;page=1220" target="_blank" rel="noopener noreferrer">國圖古籍目錄 ↗</a></article>
+      <article><span>通風研究</span><h3>開口與外部條件</h3><p>實際氣流受室外風、座向、門窗尺寸與隔間等變數影響。因此本圖僅畫可能的相對路徑，不給換氣量。</p><a href="https://www.abri.gov.tw/News_Content_Table.aspx?n=807&amp;s=39512" target="_blank" rel="noopener noreferrer">內政部建研所研究 ↗</a></article>
+      <article><span>光照研究</span><h3>遮陽與實測</h3><p>實驗屋的照明、遮陽、氣象與使用條件有特定控制，不能把示意桌面轉向視為實際照度或舒適度測量。</p><a href="https://www.abri.gov.tw/News_Content_Table.aspx?n=807&amp;s=39047" target="_blank" rel="noopener noreferrer">內政部建研所實測研究 ↗</a>　<a href="https://www.lab.abri.gov.tw/cp.aspx?n=1808" target="_blank" rel="noopener noreferrer">光環境實驗室 ↗</a></article>
+      <article><span>動線設計</span><h3>先保留可到達空間</h3><p>機構生活環境研究提示設備堆置可影響通路。其研究對象非一般住宅；本圖只比較示意幾何，不代表消防或無障礙合規。</p><a href="https://www.abri.gov.tw/News_Content_Table.aspx?n=807&amp;s=39022&amp;sms=9489" target="_blank" rel="noopener noreferrer">內政部建研所研究 ↗</a></article>
+    </div><details><summary>本工具沒有做什麼</summary><p>不會量測風速、照度或真實安全；不會提供吉凶分數、命運保證、建築施工或健康診斷，也不會取得地址、照片、私人資訊或儲存房型。遇有消防、門窗安全、特殊設備及建築專業問題，應由合格專業人士依實況判定。</p></details></section>
+  <footer><a href="./">‹ 回天衡主頁</a><span>天衡・安心居所　文化學習 × 日常觀察</span></footer>
+</main>
+<script src="./tianheng-habitat-v1.js?v=20270101"></script>
+</body>
+</html>
