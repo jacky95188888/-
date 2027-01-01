@@ -4,6 +4,14 @@ on:
   workflow_dispatch:
   push:
     paths:
+      - 'tianheng-bazi-chart-v1.html'
+      - 'tianheng-bazi-chart-v1.js'
+      - 'tianheng-bazi-results-v1.css'
+      - 'tianheng-bazi-reading-v3.css'
+      - 'tianheng-bazi-reading-v3.js'
+      - 'tianheng-bazi-chart-tests-v1.js'
+      - 'tianheng-bazi-reading-v3-tests.js'
+      - 'tianheng-chart-boundary-tests.js'
       - 'tianheng-bazi-advanced-v1.js'
       - 'tianheng-bazi-combinations-v1.js'
       - 'tianheng-bazi-geju-tiaohou-v1.js'
@@ -30,3 +38,6 @@ jobs:
         run: |
           node tianheng-bazi-tests-node-v1.js
           node tianheng-bazi-access-tests-v1.js
+          node tianheng-bazi-chart-tests-v1.js
+          node tianheng-bazi-reading-v3-tests.js
+          node tianheng-chart-boundary-tests.js
