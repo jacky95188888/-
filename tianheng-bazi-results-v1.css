@@ -72,7 +72,7 @@
 #result .notice,#result .annual-yun-context small{font-size:13px;color:#c9baa4}
 #result .chapter-link:focus-visible,#result .result-backlink:focus-visible,#result .cover-edit:focus-visible{outline:2px solid #e9c66f;outline-offset:3px}
 .bazi-workspace .th2-float{width:auto;max-width:calc(100vw - 28px);min-height:44px}
-@media(max-width:720px){.bazi-workspace .th2-float{right:12px;bottom:calc(max(10px,env(safe-area-inset-bottom)) + 78px)}}
+@media(max-width:720px){html{scroll-padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))}.bazi-workspace .th2-float{right:12px;bottom:calc(max(10px,env(safe-area-inset-bottom)) + 78px)}}
 @media(max-width:620px){
  .bazi-workspace #result{--chapter-gap:14px}
  .bazi-workspace #result .panel{padding:17px 14px;border-radius:17px}
