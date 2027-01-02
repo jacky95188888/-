@@ -54,3 +54,5 @@
 @media(prefers-reduced-motion:reduce){.guide-panel *,.guide-invite *{animation:none!important;transition:none!important}}
 
 .bazi-workspace .form-support-slot{text-align:center;margin-top:10px}.bazi-workspace .form-support-slot .th2-float{position:static;min-height:44px;width:auto;padding:9px 14px;background:#d3b67812;color:#eed39c;box-shadow:none;cursor:pointer}
+
+.guide-mode [data-th-support-v2]{display:none!important}
