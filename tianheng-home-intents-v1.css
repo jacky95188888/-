@@ -54,3 +54,7 @@
 }
 @media(max-width:390px){.th-luxe .hero:has(.intent-map){padding-left:10px;padding-right:10px}.th-luxe .intent-map{padding:10px}.th-luxe .intent-map .gateway-feature{grid-template-columns:58px minmax(0,1fr);gap:12px;padding:14px 11px}.th-luxe .intent-map .gateway-seal{width:50px;height:50px}.th-luxe .intent-map .gateway-copy b{font-size:22px}}
 @media(prefers-reduced-motion:reduce){.th-luxe .intent-map *{transition:none;animation:none}}
+
+.th-luxe #homeSupportSlot .th2-float{position:static;min-height:44px;margin-top:10px;box-shadow:none;font-size:13px;line-height:1.3;background:#201a23;cursor:pointer}
+.th-luxe #homeSupportSlot .th2-float:focus-visible{outline:3px solid #f6d98d;outline-offset:2px}
+.th-luxe .intent-map .intent-footer span{display:block}
