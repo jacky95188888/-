@@ -622,6 +622,7 @@
     .th-luxe .gateway-text small{font-size:8.5px}
   }
 </style>
+<link rel="stylesheet" href="./tianheng-home-intents-v1.css">
 </head>
 <body class="th-luxe">
  <script src="https://cdn.jsdelivr.net/npm/iztro/dist/iztro.min.js"></script>
@@ -664,46 +665,46 @@
     <p class="subtitle">九 維 命 理 交 叉 推 演</p>
     <div class="stage-release">八字二階完成・雙問事開放驗證</div>
   </div>
-  <nav class="home-gateway" aria-label="天衡主要功能">
-    <a class="gateway-feature" href="#form">
-      <span class="gateway-seal" aria-hidden="true">衡</span>
-      <span class="gateway-copy"><b>九維綜合命盤</b><small>八字二階・紫微・姓名・流年交叉推演</small></span>
-      <span class="gateway-arrow" aria-hidden="true">›</span>
-    </a>
-    <div class="gateway-label">QUICK ORACLE</div>
-    <div class="gateway-grid">
-      <button class="gateway-item" id="dailyEntry" type="button">
-        <span class="gateway-icon" aria-hidden="true">日</span><span class="gateway-text"><b>今日運勢</b><small>當日節奏與提醒</small></span><span class="gateway-arrow">›</span>
+  <nav class="home-gateway intent-map" aria-label="天衡主要功能">
+  <a class="gateway-feature" href="#form">
+    <span class="gateway-seal" aria-hidden="true">衡</span>
+    <span class="gateway-copy"><span class="intent-kicker">卷首・九維主盤</span><b>九維綜合命盤</b><small>姓名、八字、紫微與流年交叉推演</small><span class="intent-feature-action">開始填寫命盤資料 →</span></span>
+  </a>
+  <div class="intent-index"><div class="intent-index-heading"><span>四卷目錄</span><small>依你的需求選擇</small></div><div class="intent-jumps"><a href="#intent-self">壹 · 認識自己</a><a href="#intent-question">貳 · 遇事想問</a><a href="#intent-relations">參 · 關係與名字</a><a href="#intent-space">肆 · 生活空間</a></div></div>
+  <div class="intent-volumes">
+    <section id="intent-self" class="intent-volume" aria-labelledby="intent-self-title"><header class="intent-volume-head"><span class="intent-no" aria-hidden="true">壹</span><div><h2 id="intent-self-title">認識自己</h2><p>從命局結構到年度與日常</p></div></header><div class="intent-rows"><a href="./tianheng-bazi-chart-v1.html?v=20260910-chart2" class="gateway-item">
+        <span class="gateway-icon" aria-hidden="true">命</span><span class="gateway-text"><b>四柱八字專業排盤</b><small>明選出生時分，讀十神、藏干與十年大運</small></span><span class="gateway-arrow" aria-hidden="true">›</span>
+      </a>
+<a href="./tianheng-bazi-chart-v1.html?focus=annual&amp;v=20260910-chart2" class="gateway-item">
+        <span class="gateway-icon" aria-hidden="true">年</span><span class="gateway-text"><b>流年行運</b><small>排盤後選年份，查看年度與對應大運</small></span><span class="gateway-arrow" aria-hidden="true">›</span>
+      </a>
+<button class="gateway-item" id="dailyEntry" type="button">
+        <span class="gateway-icon" aria-hidden="true">日</span><span class="gateway-text"><b>今日運勢</b><small>不需填生辰，查看當日文化提醒</small></span><span class="gateway-arrow" aria-hidden="true">›</span>
       </button>
-      <a href="compat.html" class="gateway-item">
-        <span class="gateway-icon" aria-hidden="true">合</span><span class="gateway-text"><b>雙人合度</b><small>關係互動與磨合</small></span><span class="gateway-arrow">›</span>
+<a href="./tianheng-life-story-v1.html?v=20260911-life3" class="gateway-item life-story-entry">
+        <span class="gateway-icon" aria-hidden="true">緣</span><span class="gateway-text"><b>前世今生・因果課題書</b><small>文化與創作性敘事，非真實前世判定</small></span><span class="gateway-arrow" aria-hidden="true">›</span>
+      </a></div></section>
+    <section id="intent-question" class="intent-volume" aria-labelledby="intent-question-title"><header class="intent-volume-head"><span class="intent-no" aria-hidden="true">貳</span><div><h2 id="intent-question-title">遇事想問</h2><p>一事一問，先設定期限；兩種取卦方式</p></div></header><div class="intent-rows"><a href="./tianheng-wenshi-qa-v1.html?v=20260901-narrative1" class="gateway-item">
+        <span class="gateway-icon" aria-hidden="true">爻</span><span class="gateway-text"><b>六爻問事</b><small>記錄六次三枚銅錢・看爻位與日月證據</small></span><span class="gateway-arrow" aria-hidden="true">›</span>
       </a>
-      <a href="./tianheng-wenshi-qa-v1.html?v=20260901-narrative1" class="gateway-item">
-        <span class="gateway-icon" aria-hidden="true">爻</span><span class="gateway-text"><b>六爻問事</b><small>日月用神證據判讀</small></span><span class="gateway-arrow">›</span>
+<a href="./tianheng-meihua-qa-v1.html?v=20260901-narrative1" class="gateway-item">
+        <span class="gateway-icon" aria-hidden="true">梅</span><span class="gateway-text"><b>梅花易數</b><small>取提問時間或兩數・看體用互變</small></span><span class="gateway-arrow" aria-hidden="true">›</span>
+      </a></div><p class="intent-note">兩種方法均為傳統文化參考，不是事實查證或已證實的準確率。重大決定仍應依現實資訊及專業判斷。</p></section>
+    <section id="intent-relations" class="intent-volume" aria-labelledby="intent-relations-title"><header class="intent-volume-head"><span class="intent-no" aria-hidden="true">參</span><div><h2 id="intent-relations-title">關係與名字</h2><p>雙人互動、取名與改名比較</p></div></header><div class="intent-rows"><a href="compat.html" class="gateway-item">
+        <span class="gateway-icon" aria-hidden="true">合</span><span class="gateway-text"><b>雙人合度</b><small>兩人姓名與出生資料，讀取互動參考</small></span><span class="gateway-arrow" aria-hidden="true">›</span>
       </a>
-      <a href="./tianheng-meihua-qa-v1.html?v=20260901-narrative1" class="gateway-item">
-        <span class="gateway-icon" aria-hidden="true">梅</span><span class="gateway-text"><b>梅花易數</b><small>體用互變近期建議</small></span><span class="gateway-arrow">›</span>
+<a href="./tianheng-name-v1.html?v=20260902-name1" class="gateway-item">
+        <span class="gateway-icon" aria-hidden="true">名</span><span class="gateway-text"><b>九維取名</b><small>姓氏、避用字與手填四柱，參考候選名</small></span><span class="gateway-arrow" aria-hidden="true">›</span>
       </a>
-      <a href="./tianheng-name-v1.html?v=20260902-name1" class="gateway-item">
-        <span class="gateway-icon" aria-hidden="true">名</span><span class="gateway-text"><b>九維取名</b><small>命局字義聲韻合參</small></span><span class="gateway-arrow">›</span>
-      </a>
-      <a href="./tianheng-rename-v1.html?v=20260902-name1" class="gateway-item">
-        <span class="gateway-icon" aria-hidden="true">改</span><span class="gateway-text"><b>改名比較</b><small>原名與候選名並存</small></span><span class="gateway-arrow">›</span>
-      </a>
-      <a href="./tianheng-bazi-chart-v1.html?v=20260910-chart2" class="gateway-item">
-        <span class="gateway-icon" aria-hidden="true">命</span><span class="gateway-text"><b>四柱八字專業排盤</b><small>十神・藏干・旺衰・十年大運</small></span><span class="gateway-arrow">›</span>
-      </a>
-      <a href="./tianheng-bazi-chart-v1.html?focus=annual&amp;v=20260910-chart2" class="gateway-item">
-        <span class="gateway-icon" aria-hidden="true">年</span><span class="gateway-text"><b>流年行運</b><small>年份・十神・大運合沖</small></span><span class="gateway-arrow">›</span>
-      </a>
-      <a href="./tianheng-habitat-v1.html?v=20270101" class="gateway-item habitat-entry">
-        <span class="gateway-icon" aria-hidden="true">居</span><span class="gateway-text"><b>安心居所・空間圖冊</b><small>三種居所互動示範・文化方位 × 日常動線</small></span><span class="gateway-arrow" aria-hidden="true">›</span>
-      </a>
-      <a href="./tianheng-life-story-v1.html?v=20260911-life3" class="gateway-item life-story-entry">
-        <span class="gateway-icon" aria-hidden="true">緣</span><span class="gateway-text"><b>前世今生・因果課題書</b><small>前世處境・因果重演・今生化解</small></span><span class="gateway-arrow">›</span>
-      </a>
-    </div>
-  </nav>
+<a href="./tianheng-rename-v1.html?v=20260902-name1" class="gateway-item">
+        <span class="gateway-icon" aria-hidden="true">改</span><span class="gateway-text"><b>改名比較</b><small>原名、候選名與手填四柱，並列比較</small></span><span class="gateway-arrow" aria-hidden="true">›</span>
+      </a></div></section>
+    <section id="intent-space" class="intent-volume" aria-labelledby="intent-space-title"><header class="intent-volume-head"><span class="intent-no" aria-hidden="true">肆</span><div><h2 id="intent-space-title">生活空間</h2><p>從示意房間開始，不需住址</p></div></header><div class="intent-rows"><a href="./tianheng-habitat-v1.html?v=20270101" class="gateway-item habitat-entry">
+        <span class="gateway-icon" aria-hidden="true">居</span><span class="gateway-text"><b>安心居所・空間圖冊</b><small>三種房間示例・觀察門窗與日常動線</small></span><span class="gateway-arrow" aria-hidden="true">›</span>
+      </a></div><p class="intent-note">可切換文化方位與日常動線，觀察示例中的家具擺放；不作風水吉凶或建築安全認證。</p></section>
+  </div>
+  <p class="intent-footer">傳統命理文化探索・生活思考參考</p>
+</nav>
 </header>
 <section class="form" id="form">
   <div class="form-intro">
