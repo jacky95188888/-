@@ -8,6 +8,12 @@ on:
       - 'TIANHENG_MEIHUA_*.md'
       - 'index.html'
       - '.github/workflows/test-tianheng-meihua-v1.yml'
+  pull_request:
+    paths:
+      - 'tianheng-meihua-*.js'
+      - 'TIANHENG_MEIHUA_*.md'
+      - 'index.html'
+      - '.github/workflows/test-tianheng-meihua-v1.yml'
 
 jobs:
   regression:
