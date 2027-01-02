@@ -39,10 +39,15 @@ test("首頁提供前世今生因果課題書入口", () => {
   assert.ok(html.includes('前世今生・因果課題書'));
 });
 
-test("首頁採主功能卡與四格快捷入口", () => {
-  assert.ok(html.includes('class="home-gateway"'));
-  assert.ok(html.includes('class="gateway-feature"'));
-  assert.ok(html.includes('class="gateway-grid"'));
+test("首頁採主盤卷首與四卷意圖索引，保留雙問事", () => {
+  const nav = html.match(/<nav class="home-gateway intent-map"[\s\S]*?<\/nav>/)?.[0] || "";
+  assert.ok(nav.includes('class="gateway-feature" href="#form"'));
+  for(const id of ["intent-self","intent-question","intent-relations","intent-space"]){
+    assert.ok(nav.includes('id="'+id+'"') && nav.includes('href="#'+id+'"'));
+  }
+  const q = nav.match(/<section id="intent-question"[\s\S]*?<\/section>/)?.[0] || "";
+  assert.ok(q.includes('./tianheng-wenshi-qa-v1.html?v=20260901-narrative1'));
+  assert.ok(q.includes('./tianheng-meihua-qa-v1.html?v=20260901-narrative1'));
 });
 
 test("問事仍採獨立頁延遲進入", () => {
