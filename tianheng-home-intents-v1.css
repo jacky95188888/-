@@ -58,3 +58,5 @@
 .th-luxe #homeSupportSlot .th2-float{position:static;min-height:44px;margin-top:10px;box-shadow:none;font-size:13px;line-height:1.3;background:#201a23;cursor:pointer}
 .th-luxe #homeSupportSlot .th2-float:focus-visible{outline:3px solid #f6d98d;outline-offset:2px}
 .th-luxe .intent-map .intent-footer span{display:block}
+
+@media(min-width:900px){body.th-luxe:has(.intent-map){max-width:1000px}.th-luxe #app:has(.intent-map)>.th2-card{max-width:560px}.th-luxe .hero:has(.intent-map)>.gateway-item{max-width:560px}}
