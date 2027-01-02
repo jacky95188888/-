@@ -8,6 +8,12 @@ on:
       - 'TIANHENG_WENSHI_*.md'
       - 'index.html'
       - '.github/workflows/test-tianheng-wenshi-v1.yml'
+  pull_request:
+    paths:
+      - 'tianheng-wenshi-*.js'
+      - 'TIANHENG_WENSHI_*.md'
+      - 'index.html'
+      - '.github/workflows/test-tianheng-wenshi-v1.yml'
 
 jobs:
   validation:
