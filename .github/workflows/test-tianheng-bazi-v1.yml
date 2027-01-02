@@ -5,6 +5,35 @@ on:
   push:
     paths:
       - 'tianheng-bazi-chart-v1.html'
+      - 'tianheng-bazi-guide-v1.js'
+      - 'tianheng-bazi-guide-v1.css'
+      - 'tianheng-bazi-guide-tests-v1.js'
+      - 'tianheng-bazi-chart-v1.js'
+      - 'tianheng-bazi-results-v1.css'
+      - 'tianheng-bazi-reading-v3.css'
+      - 'tianheng-bazi-reading-v3.js'
+      - 'tianheng-bazi-chart-tests-v1.js'
+      - 'tianheng-bazi-reading-v3-tests.js'
+      - 'tianheng-chart-boundary-tests.js'
+      - 'tianheng-bazi-advanced-v1.js'
+      - 'tianheng-bazi-combinations-v1.js'
+      - 'tianheng-bazi-geju-tiaohou-v1.js'
+      - 'tianheng-bazi-quality-v1.js'
+      - 'tianheng-bazi-engine-v1.js'
+      - 'tianheng-bazi-integration-v1.js'
+      - 'tianheng-bazi-access-v1.js'
+      - 'tianheng-bazi-codes-admin.html'
+      - 'tianheng-bazi-access-tests-v1.js'
+      - 'index.html'
+      - 'tianheng-bazi-tests-node-v1.js'
+      - 'tianheng-bazi-tests-v1.html'
+      - '.github/workflows/test-tianheng-bazi-v1.yml'
+  pull_request:
+    paths:
+      - 'tianheng-bazi-chart-v1.html'
+      - 'tianheng-bazi-guide-v1.js'
+      - 'tianheng-bazi-guide-v1.css'
+      - 'tianheng-bazi-guide-tests-v1.js'
       - 'tianheng-bazi-chart-v1.js'
       - 'tianheng-bazi-results-v1.css'
       - 'tianheng-bazi-reading-v3.css'
@@ -41,3 +70,4 @@ jobs:
           node tianheng-bazi-chart-tests-v1.js
           node tianheng-bazi-reading-v3-tests.js
           node tianheng-chart-boundary-tests.js
+          node tianheng-bazi-guide-tests-v1.js

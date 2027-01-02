@@ -1,0 +1,60 @@
+/* Tianheng guide: warm-paper learned reading and separated institutional example. */
+.bazi-workspace .guide-invite{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 16px;padding:18px 20px;border:1px solid #b28d56;border-radius:14px;background:linear-gradient(120deg,#352637,#19131f);box-shadow:0 12px 28px #0005;color:#f4e7d0}
+.guide-invite h2{font-size:22px;margin:5px 0 5px;color:#f9e6b7;line-height:1.4}
+.guide-kicker{color:#d6b77a;font-size:12px;font-weight:700;letter-spacing:.14em}
+.guide-invite p,.guide-head p{font-size:14px;margin:0;color:#d1c4af;line-height:1.65}
+.bazi-workspace .guide-invite button,.bazi-workspace .guide-exit{width:auto;min-height:48px;padding:11px 16px;background:#e8c878;border:1px solid #e8c878;color:#241a0e;font-size:15px;font-weight:800;border-radius:8px;cursor:pointer}
+.guide-mode #input-panel,.guide-mode #result,.guide-mode #guide-invite,.guide-mode>.th2-float{display:none!important}
+.bazi-workspace .guide-panel{--guide-ink:#33271b;--guide-muted:#6d563f;--guide-gold:#c4a062;margin:0 0 18px;padding:22px;border:1px solid #af8950;border-radius:20px;background:linear-gradient(155deg,#261b2b,#121017);box-shadow:0 18px 52px #0007;scroll-margin-top:12px}
+.guide-head{display:flex;justify-content:space-between;align-items:flex-start;gap:13px}
+.guide-head h2{font-size:clamp(28px,5vw,35px);margin:7px 0;color:#f9e8bd;line-height:1.22}
+.guide-stamp{display:grid;place-items:center;flex:none;padding:7px 9px;border:2px solid #ba805e;background:#6c392f55;color:#e7ac84;font:700 17px/1.22 "Noto Serif TC",serif;transform:rotate(-3deg);border-radius:3px}
+.guide-fixture{margin:15px 0;padding:11px 13px;border-left:3px solid #d2a664;background:#ffffff08;font-size:14px;color:#e3d2b5}
+.guide-fixture strong,.guide-fixture span,.guide-fixture small{display:block}
+.guide-fixture strong{color:#f0d28a}
+.guide-fixture small{font-size:12px;color:#c9baa3;margin-top:3px;line-height:1.6}
+.guide-paper{color:var(--guide-ink);background:radial-gradient(ellipse at top left,#fff7e2,#f0e3c8 70%,#e0cba5);border:1px solid #ac8951;border-radius:12px;padding:13px;box-shadow:inset 0 0 0 3px #fff7e080,0 8px 20px #0003}
+.guide-paper-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 11px;padding-bottom:9px;border-bottom:1px solid #a3875845}
+.guide-paper-head b{font-size:18px;letter-spacing:.1em}.guide-paper-head span{font-size:12px;color:var(--guide-muted)}
+.guide-pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.bazi-workspace .guide-pillars button{width:100%;min-width:0;border:1px solid #b6a07a;background:#f9efd8;color:#33271b;border-radius:7px;padding:10px 3px;box-shadow:none;cursor:pointer}
+.bazi-workspace .guide-pillars button[data-day="true"]{background:#e7d3ac;border-color:#976d37}
+.bazi-workspace .guide-pillars button[aria-pressed="true"]{outline:2px solid #825a2b;outline-offset:1px;background:#e2c68d}
+.guide-pillars small,.guide-pillars strong,.guide-pillars span{display:block}
+.guide-pillars small{font-size:13px;color:#6d5136}
+.guide-gan,.guide-zhi{font:800 29px/1.22 "Noto Serif TC",serif}
+.guide-gan{color:#753f2c;margin-top:6px}.guide-zhi{color:#365b52}
+.guide-pillars span{font-size:12px;color:#59432e;margin-top:5px}
+.guide-pillar-reading{border-top:1px solid #a3875845;margin-top:11px;padding:9px 1px 0;color:#463422;min-height:90px}
+.guide-pillar-reading b{font-size:15px;color:#603e24}.guide-pillar-reading p{font-size:13px;line-height:1.6;margin:5px 0 0}
+.guide-step-index,.guide-year-buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:14px 0}
+.bazi-workspace .guide-step-index button,.bazi-workspace .guide-year-buttons button,.bazi-workspace .guide-step-actions button{width:100%;min-height:46px;border:1px solid #886b46;background:#211925;color:#e5cfaa;font-size:13px;line-height:1.4;padding:9px 4px;border-radius:7px;cursor:pointer;box-shadow:none}
+.guide-step-index button small{display:block;font-size:11px;color:#d7b875}
+.bazi-workspace .guide-step-index button[aria-pressed="true"],.bazi-workspace .guide-year-buttons button[aria-pressed="true"]{background:#dbc18a;border-color:#e0c791;color:#302210;font-weight:800}
+.guide-step-index button[aria-pressed="true"] small{color:#66451f}
+.guide-lesson{padding:17px;border:1px solid #80663d;border-radius:12px;background:#17131e}
+.guide-lesson-label{font-size:12px;color:#d9b875;letter-spacing:.12em;font-weight:700}
+.guide-lesson h3{color:#f2ddb0;font-size:22px;line-height:1.35;margin:7px 0}
+.guide-lesson p{margin:9px 0;color:#e0d3bd;font-size:15px;line-height:1.8}
+.guide-lesson .guide-proof{font-size:14px;padding:11px;border-left:2px solid #aa8851;background:#292232;color:#ded0b9}
+.guide-timeline{display:grid;gap:8px}
+.guide-timeline>div{border-left:3px solid #ab8a5b;padding:10px 13px;background:#231b2d;border-radius:0 7px 7px 0}
+.guide-timeline>div:nth-child(2){border-color:#93b7dc}.guide-timeline>div:nth-child(3){border-color:#e5a387}
+.guide-timeline small,.guide-timeline strong,.guide-timeline span{display:block}
+.guide-timeline small{font-size:12px;color:#ccbea8}.guide-timeline strong{font-size:17px;color:#f5ddac;margin:4px 0}.guide-timeline span{font-size:12px;color:#cbbea9}
+.guide-step-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:15px}
+.guide-step-actions button:disabled{opacity:.45;cursor:default}
+.guide-limit,.guide-safe{color:#c9baa4;font-size:13px;line-height:1.65;margin:14px 0}
+.bazi-workspace .guide-exit{display:block;width:100%}
+.guide-safe{text-align:center;margin:7px 0 0}
+.bazi-workspace .guide-panel button:focus-visible,.bazi-workspace .guide-invite button:focus-visible{outline:3px solid #e8c878;outline-offset:3px}
+.bazi-workspace .guide-pillars button:focus-visible{outline:3px solid #583d1e;outline-offset:1px}
+.chart-dirty{padding:11px 13px;margin-top:12px;border:1px solid #b18b59;border-left:3px solid #d1a769;border-radius:7px;background:#31231c;color:#f4ddb6;font-size:14px;line-height:1.7}
+@media(max-width:620px){.bazi-workspace .guide-invite{display:block;padding:14px}.bazi-workspace .guide-invite button{width:100%;margin-top:11px}.bazi-workspace .guide-panel{padding:15px}.guide-lesson{padding:13px}.guide-paper{padding:10px}.guide-gan,.guide-zhi{font-size:25px}}
+@media(prefers-reduced-motion:reduce){.guide-panel *,.guide-invite *{animation:none!important;transition:none!important}}
+
+.bazi-workspace .form-support-slot{text-align:center;margin-top:10px}.bazi-workspace .form-support-slot .th2-float{position:static;min-height:44px;width:auto;padding:9px 14px;background:#d3b67812;color:#eed39c;box-shadow:none;cursor:pointer}
+
+.guide-mode [data-th-support-v2]{display:none!important}
+
+.bazi-workspace .guide-panel .guide-stamp{display:flex;align-items:center;justify-content:center;flex:0 0 48px;width:48px;height:56px;min-width:48px;min-height:56px;box-sizing:border-box;padding:4px;writing-mode:vertical-rl;text-orientation:upright;line-height:1;letter-spacing:.1em;border:1px solid #c38c68;border-radius:5px;background:#6c392f55;color:#e7b08e;font:700 17px/1 "Noto Serif TC",serif;transform:rotate(-3deg)}
